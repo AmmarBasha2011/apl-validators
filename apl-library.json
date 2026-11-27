@@ -1,0 +1,21 @@
+{
+  "name": "validators",
+  "package": "validators",
+  "version": "1.0.0",
+  "title": "مكتبة validators — التحقق من البيانات للغة APL",
+  "description": "التحقق من البريد والروابط والآيبيهات والبطاقات والأرقام القومية.",
+  "entry": "validators_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "validators"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "validators",
+    "validators"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-validators"
+}
